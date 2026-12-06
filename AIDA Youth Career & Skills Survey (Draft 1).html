@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Youth Skills, Interests & Career Mapping — Kemandirian Team PPG AUNZ</title>
+<meta name="description" content="5-minute survey mapping the skills, qualifications and career goals of youth in Australia & New Zealand. Confidential.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#120d2b">
+<style>
+:root{--ink:#120d2b;--ink2:#1a1340;--ink3:#251b57;--field:#0e0a24;--line:#43368a;--cream:#fff6e8;--mut:#c9c0e6;--amber:#ffb13b;--amber2:#ffcf85;--lilac:#b9a8ff;--err:#ff9aa6;--r:18px;--ease:cubic-bezier(.22,.9,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--ink);color:var(--cream);font-size:17px;line-height:1.6;overflow:hidden}
+::selection{background:var(--amber);color:var(--ink)}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.18}
+h1{font-size:clamp(32px,5.6vw,58px)}
+h2{font-size:clamp(26px,3.6vw,40px)}
+h3{font-size:19px;letter-spacing:-.01em}
+p{color:var(--mut)}
+a{color:inherit}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);font-weight:700;display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--amber)}
+#deck{height:100vh;height:100dvh;overflow-y:scroll;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+[hidden]{display:none!important}
+.slide{min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;position:relative;padding:clamp(28px,6vw,80px) clamp(20px,7vw,120px) 110px;overflow:clip}
+.slide::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 0%,rgba(185,168,255,.13),transparent 55%),radial-gradient(ellipse at 0% 100%,rgba(255,177,59,.07),transparent 50%);pointer-events:none}
+.inner{position:relative;z-index:2;width:100%;max-width:1120px;margin:0 auto}
+.a{background:var(--ink)}.b{background:linear-gradient(180deg,var(--ink2),var(--ink))}.c{background:var(--ink2)}
+.cover{align-items:center;text-align:center}
+.cover h1{max-width:900px;margin:0 auto}
+.cover .lead{max-width:700px;margin:22px auto 0;font-size:clamp(17px,2vw,20px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:28px 0 32px}
+.chip{border:1px solid var(--line);background:rgba(37,27,87,.7);border-radius:999px;padding:7px 16px;font-size:14px;color:var(--cream);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:13px 28px;border:0;border-radius:12px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;text-decoration:none;background:var(--amber);color:#2b1700;transition:transform .2s var(--ease),background .2s}
+.btn:hover{background:var(--amber2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--ink3);border-color:var(--lilac)}
+.btn.sm{min-height:44px;padding:10px 20px;font-size:15px}
+.btn[disabled]{opacity:.6;cursor:not-allowed;transform:none}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,#dotnav button:focus-visible,#arrows button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+mark.hl{background:linear-gradient(transparent 58%,rgba(255,177,59,.5) 58%) no-repeat 0 0/0% 100%;color:#fff;font-weight:700;padding:0 3px;transition:background-size .9s var(--ease) .3s}
+mark.hl.in{background-size:100% 100%}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.card{background:linear-gradient(160deg,var(--ink3),var(--ink2));border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card .n{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--amber);font-weight:700;font-size:15px;margin-bottom:10px;display:block}
+.note{border-left:4px solid var(--amber);background:var(--ink3);border-radius:0 var(--r) var(--r) 0;padding:18px 22px;margin-top:26px;color:var(--mut)}
+.help{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px;color:var(--mut);font-size:15px}
+.split{display:grid;grid-template-columns:.8fr 1.45fr;gap:clamp(28px,5vw,72px);align-items:start}
+.side{position:sticky;top:8vh;align-self:start}
+.side p{margin-top:12px;max-width:340px}
+.fbox{background:linear-gradient(160deg,var(--ink3),var(--ink2));border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px)}
+.f{border:0;margin:0 0 26px}
+
+.f>label,.f>legend{display:block;font-weight:700;font-size:16px;color:var(--cream);margin-bottom:4px;padding:0}
+.req::after{content:" *";color:var(--amber)}
+.h{display:block;font-size:14px;color:var(--mut);margin-bottom:8px;font-weight:400}
+input[type=text],input[type=email],input[type=tel],input[type=number],select{width:100%;min-height:48px;padding:11px 14px;font:inherit;font-size:16px;color:var(--cream);background:var(--field);border:1.5px solid var(--line);border-radius:12px}
+input::placeholder{color:#8f83c4}
+.opts{display:grid;gap:8px;margin-top:6px}
+.opts.cols{grid-template-columns:repeat(2,1fr)}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;background:var(--field);border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:16px;line-height:1.45;color:var(--cream);transition:border-color .2s,background .2s}
+.opt:hover{border-color:var(--lilac)}
+.opt input{flex:0 0 20px;width:20px;height:20px;margin-top:2px;accent-color:var(--amber)}
+.opt:has(input:checked){border-color:var(--amber);background:#2f2162}
+.opt small{display:block;color:var(--mut);font-size:14px}
+.grp{margin:20px 0 6px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.err{display:none;color:var(--err);font-size:14px;font-weight:600;margin-top:6px}
+.bad .err{display:block}
+.bad input[type=text],.bad input[type=email],.bad input[type=tel],.bad input[type=number],.bad select,.bad .opt{border-color:var(--err)}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
+.msg{display:none;margin-top:18px;padding:14px 16px;border-radius:12px;background:#3d1832;border:1px solid #7a2e4f;color:#ffd9df;font-size:15px}
+.msg ul{margin:6px 0 0 18px}
+.msg a{color:var(--amber2);font-weight:700}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.center{text-align:center;align-items:center}
+.center h2{max-width:780px;margin:0 auto}
+.center .lead{max-width:600px;margin:16px auto 0}
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--lilac),var(--amber));z-index:60;width:0;transition:width .2s linear}
+#dotnav{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:14px}
+#dotnav button{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25);border:0;cursor:pointer;padding:0;transition:all .3s var(--ease)}
+#dotnav button.active{background:var(--amber);transform:scale(1.5);box-shadow:0 0 0 4px rgba(255,177,59,.2)}
+#arrows{position:fixed;bottom:20px;left:clamp(16px,3vw,48px);z-index:50;display:flex;gap:12px;align-items:center;background:rgba(18,13,43,.8);border:1px solid var(--line);border-radius:999px;padding:6px 10px;backdrop-filter:blur(6px)}
+#arrows button{width:42px;height:42px;border-radius:50%;background:transparent;border:1px solid var(--line);color:var(--cream);cursor:pointer;font-size:18px;transition:all .25s}
+#arrows button:hover{background:var(--amber);border-color:var(--amber);color:#2b1700}
+#slidecount{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--mut);letter-spacing:.08em;min-width:64px;text-align:center}
+.submitted .slide:not(#sdone),.submitted #dotnav{display:none}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:22px}.side{position:static}.side p{max-width:none}.grid3{grid-template-columns:1fr}#dotnav{display:none}}
+@media(max-width:900px){#arrows{display:none}.slide{padding-bottom:40px}}
+@media(max-width:640px){body{font-size:16px}.opts.cols{grid-template-columns:1fr}.btn{width:100%}.nav .btn{flex:1 1 100%}.slide{padding:26px 18px 40px}#deck{scroll-snap-type:y proximity}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}mark.hl{background-size:100% 100%}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<nav id="dotnav" aria-label="Pages"></nav>
+<div id="arrows"><button id="prevBtn" aria-label="Previous page">&#8593;</button><span id="slidecount">01 / 09</span><button id="nextBtn" aria-label="Next page">&#8595;</button></div>
+
+<main id="deck">
+
+<section class="slide a cover" id="s0" data-label="Intro"><div class="inner">
+  <span class="eyebrow">Kemandirian Team · PPG AUNZ</span>
+  <h1>Youth Skills, Interests &amp; Career Mapping</h1>
+  <p class="lead">A 5-minute survey mapping the skills, qualifications and career or business goals of our youth in Australia &amp; New Zealand. The results decide <mark class="hl">which mentoring, job leads and workshops</mark> the Kemandirian Team organises.</p>
+  <div class="chips"><span class="chip">5 sections</span><span class="chip">About 5 minutes</span><span class="chip">Confidential</span></div>
+  <button class="btn" type="button" data-go="1" data-ev="start">Start survey</button>
+</div></section>
+
+<section class="slide b" id="s1" data-label="How answers are used"><div class="inner">
+  <span class="eyebrow">Before you start</span>
+  <h2 class="reveal">How your answers are used</h2>
+  <div class="grid3">
+    <div class="card reveal"><span class="n">01</span><h3>Mentoring</h3><p>You are matched with professionals in your field or your target industry.</p></div>
+    <div class="card reveal"><span class="n">02</span><h3>Job &amp; apprenticeship leads</h3><p>We share verified openings that fit your skills, licences and work rights.</p></div>
+    <div class="card reveal"><span class="n">03</span><h3>Workshops</h3><p>Topics are chosen from the needs most respondents select.</p></div>
+  </div>
+  <div class="note reveal"><mark class="hl">Only the Kemandirian Team and Regional Leadership (Pengurus Daerah)</mark> can access your answers. Data is used for community development only. Visa questions are optional.</div>
+  <div class="help reveal"><span>Questions about the survey?</span><a class="btn ghost sm" data-wa="61424452954" data-name="Raju" href="#" target="_blank" rel="noopener">WhatsApp Raju</a><a class="btn ghost sm" data-wa="61412222373" data-name="Fitri" href="#" target="_blank" rel="noopener">WhatsApp Fitri</a></div>
+</div></section>
+
+<form id="sf" novalidate autocomplete="on" style="display:contents">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+<section class="slide a" id="s2" data-label="Section 1" data-form><div class="inner split">
+  <div class="side"><span class="eyebrow">Section 1 / 5</span><h2>Personal &amp; Location Details</h2><p>Used to contact you and match you with your local group.</p></div>
+  <div class="fbox">
+    <div class="f" data-k="t"><label class="req" for="fullName">Full Name</label><input type="text" id="fullName" name="fullName" autocomplete="name" required><div class="err">Please enter your full name.</div></div>
+    <fieldset class="f" data-k="r"><legend class="req">Gender</legend><div class="opts cols"><label class="opt"><input type="radio" name="gender" value="Male">Male</label><label class="opt"><input type="radio" name="gender" value="Female">Female</label></div><div class="err">Please choose one.</div></fieldset>
+    <div class="f" data-k="age"><label class="req" for="age">Current Age</label><input type="number" id="age" name="age" min="10" max="60" inputmode="numeric" required><div class="err">Please enter a valid age.</div></div>
+    <div class="f" data-k="phone"><label class="req" for="phone">Active Mobile Number (WhatsApp)</label><span class="h">For job alerts and workshop updates.</span><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx" required><div class="err">Please enter a valid mobile number.</div></div>
+    <div class="f" data-k="email"><label class="req" for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email" required><div class="err">Please enter a valid email address.</div></div>
+    <div class="f" data-k="t"><label class="req" for="suburb">Suburb &amp; State / Territory</label><span class="h">e.g. Clayton VIC, Perth WA, or your city in New Zealand.</span><input type="text" id="suburb" name="suburb" autocomplete="address-level2" required><div class="err">Please enter your suburb and state.</div></div>
+    <div class="f" data-k="sel"><label class="req" for="group">Local Group (Kelompok)</label><select id="group" name="group" required><option value="">Select your group</option><option>Sydney 1</option><option>Sydney 2</option><option>Wellington</option><option>Brisbane</option><option>Cairns</option><option>Hobart</option><option>Auckland</option><option>Melbourne</option><option>Adelaide</option><option>Perth</option><option>Darwin</option><option>Other / Not sure</option></select><div class="err">Please select your group.</div></div>
+    <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+
+<section class="slide b" id="s3" data-label="Section 2" data-form><div class="inner split">
+  <div class="side"><span class="eyebrow">Section 2 / 5</span><h2>Education &amp; Current Activity</h2><p>Where you are right now.</p></div>
+  <div class="fbox">
+    <fieldset class="f" data-k="r"><legend class="req">Highest level of education completed (or currently undertaking)</legend><div class="opts">
+      <label class="opt"><input type="radio" name="education" value="High School">High School (Year 10 / Year 12 / HSC / VCE / etc.)</label>
+      <label class="opt"><input type="radio" name="education" value="TAFE / VET Certificate">TAFE / VET Certificate (Cert I, II, III, or IV)</label>
+      <label class="opt"><input type="radio" name="education" value="Diploma / Advanced Diploma">Diploma / Advanced Diploma</label>
+      <label class="opt"><input type="radio" name="education" value="Bachelor's Degree">Bachelor's Degree (Undergraduate)</label>
+      <label class="opt"><input type="radio" name="education" value="Postgraduate Degree">Postgraduate Degree (Master's / PhD)</label>
+      <label class="opt"><input type="radio" name="education" value="Overseas Qualification">Overseas Qualification (from Indonesia or other countries)</label>
+      <label class="opt"><input type="radio" name="education" value="Other">Other</label></div>
+      <input type="text" name="educationOther" placeholder="If other, please specify" style="margin-top:8px" aria-label="Other education"><div class="err">Please choose one.</div></fieldset>
+    <div class="f"><label for="field">Field of Study / Trade / Major</label><span class="h">e.g. Accounting, Nursing, IT, Carpentry, Civil Engineering, Business.</span><input type="text" id="field" name="field"></div>
+    <fieldset class="f" data-k="r"><legend class="req">Current primary activity / employment status</legend><div class="opts">
+      <label class="opt"><input type="radio" name="activity" value="Studying Full-Time">Studying Full-Time (University / TAFE / College)</label>
+      <label class="opt"><input type="radio" name="activity" value="Working Full-Time">Working Full-Time</label>
+      <label class="opt"><input type="radio" name="activity" value="Working Part-Time or Casual">Working Part-Time or Casual</label>
+      <label class="opt"><input type="radio" name="activity" value="Apprenticeship / Traineeship">Apprenticeship / Traineeship</label>
+      <label class="opt"><input type="radio" name="activity" value="Self-Employed / Business / Freelancing">Self-Employed / Running a Business / Freelancing (ABN Holder)</label>
+      <label class="opt"><input type="radio" name="activity" value="Actively Looking for Work">Actively Looking for Work (Jobseeker)</label>
+      <label class="opt"><input type="radio" name="activity" value="Not Working and Not Studying">Currently Not Working and Not Studying</label></div><div class="err">Please choose one.</div></fieldset>
+    <fieldset class="f"><legend>Current visa / work rights status <small style="color:var(--mut);font-weight:400">(optional)</small></legend><span class="h">Helps us match relevant job opportunities.</span><div class="opts">
+      <label class="opt"><input type="radio" name="visa" value="Citizen / PR">Australian Citizen / Permanent Resident (PR)</label>
+      <label class="opt"><input type="radio" name="visa" value="Student Visa (500)">Student Visa (Subclass 500)</label>
+      <label class="opt"><input type="radio" name="visa" value="Temporary Graduate (485)">Temporary Graduate Visa (Subclass 485)</label>
+      <label class="opt"><input type="radio" name="visa" value="Working Holiday (417/462)">Working Holiday Visa (Subclass 417 / 462)</label>
+      <label class="opt"><input type="radio" name="visa" value="Other / Prefer not to say">Other / Prefer not to say</label></div></fieldset>
+    <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+
+<section class="slide a" id="s4" data-label="Section 3" data-form><div class="inner split">
+  <div class="side"><span class="eyebrow">Section 3 / 5</span><h2>Skills, Licences &amp; Qualifications</h2><p>Select everything that applies.</p></div>
+  <div class="fbox">
+    <fieldset class="f"><legend>Which technical skills or industries do you currently have experience in?</legend><span class="h">Select all that apply.</span>
+      <div class="grp">Administration, Finance &amp; Corporate</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Accounting/Bookkeeping">Accounting / Bookkeeping</label><label class="opt"><input type="checkbox" name="skills" value="Customer Service">Customer Service</label><label class="opt"><input type="checkbox" name="skills" value="Data Entry">Data Entry</label><label class="opt"><input type="checkbox" name="skills" value="Project Management">Project Management</label><label class="opt"><input type="checkbox" name="skills" value="Microsoft Excel">Microsoft Excel</label></div>
+      <div class="grp">Trades &amp; Construction</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Carpentry">Carpentry</label><label class="opt"><input type="checkbox" name="skills" value="Electrical">Electrical</label><label class="opt"><input type="checkbox" name="skills" value="Plumbing">Plumbing</label><label class="opt"><input type="checkbox" name="skills" value="Painting">Painting</label><label class="opt"><input type="checkbox" name="skills" value="Warehousing/Forklift">Warehousing / Forklift</label><label class="opt"><input type="checkbox" name="skills" value="General Labouring">General Labouring</label></div>
+      <div class="grp">Hospitality &amp; Retail</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Barista/Cafe">Barista / Café</label><label class="opt"><input type="checkbox" name="skills" value="Commercial Cookery/Chef">Commercial Cookery / Chef</label><label class="opt"><input type="checkbox" name="skills" value="Retail Sales">Retail Sales</label><label class="opt"><input type="checkbox" name="skills" value="Event Staffing">Event Staffing</label></div>
+      <div class="grp">Health, Care &amp; Education</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Aged Care">Aged Care</label><label class="opt"><input type="checkbox" name="skills" value="Disability Support (NDIS)">Disability Support (NDIS)</label><label class="opt"><input type="checkbox" name="skills" value="Childcare/Early Childhood">Childcare / Early Childhood</label><label class="opt"><input type="checkbox" name="skills" value="Nursing/Allied Health">Nursing / Allied Health</label></div>
+      <div class="grp">IT, Digital &amp; Creative</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Software Development/Coding">Software Development / Coding</label><label class="opt"><input type="checkbox" name="skills" value="Graphic Design">Graphic Design</label><label class="opt"><input type="checkbox" name="skills" value="Photography/Videography">Photography / Videography</label><label class="opt"><input type="checkbox" name="skills" value="Video Editing">Video Editing</label><label class="opt"><input type="checkbox" name="skills" value="Digital Marketing/Social Media">Digital Marketing / Social Media</label></div>
+      <div class="grp">Transport &amp; Logistics</div><div class="opts cols">
+        <label class="opt"><input type="checkbox" name="skills" value="Delivery Driving">Delivery Driving</label><label class="opt"><input type="checkbox" name="skills" value="Rideshare">Rideshare</label><label class="opt"><input type="checkbox" name="skills" value="Truck Driving">Truck Driving</label></div>
+      <input type="text" name="skillsOther" placeholder="Other (optional)" style="margin-top:10px" aria-label="Other skills"></fieldset>
+    <fieldset class="f"><legend>Do you currently hold any Australian licences, tickets, or certifications?</legend><span class="h">Select all that apply.</span><div class="opts">
+      <label class="opt"><input type="checkbox" name="licences" value="Driver's Licence">Australian Driver's Licence (Full / P1 / P2)</label>
+      <label class="opt"><input type="checkbox" name="licences" value="White Card">White Card (Construction Induction)</label>
+      <label class="opt"><input type="checkbox" name="licences" value="RSA/RCG">RSA (Responsible Service of Alcohol) / RCG</label>
+      <label class="opt"><input type="checkbox" name="licences" value="WWCC/NDIS Screening">Working With Children Check (WWCC) / NDIS Worker Screening Check</label>
+      <label class="opt"><input type="checkbox" name="licences" value="First Aid & CPR">First Aid &amp; CPR Certificate</label>
+      <label class="opt"><input type="checkbox" name="licences" value="Forklift Licence">Forklift Licence (LF / LO)</label>
+      <label class="opt"><input type="checkbox" name="licences" value="None">None of the above</label></div>
+      <input type="text" name="licencesOther" placeholder="Other (optional)" style="margin-top:10px" aria-label="Other licences"></fieldset>
+    <fieldset class="f"><legend>How would you rate your proficiency in your primary skill or trade?</legend><div class="opts cols">
+      <label class="opt"><input type="radio" name="level" value="1 - Beginner"><span><b>1 · Beginner</b><small>Basic knowledge / currently learning</small></span></label>
+      <label class="opt"><input type="radio" name="level" value="2 - Intermediate"><span><b>2 · Intermediate</b><small>Can work independently on standard tasks</small></span></label>
+      <label class="opt"><input type="radio" name="level" value="3 - Experienced"><span><b>3 · Experienced</b><small>Solid work / industry experience</small></span></label>
+      <label class="opt"><input type="radio" name="level" value="4 - Advanced/Expert"><span><b>4 · Advanced / Expert</b><small>Confident to mentor or train others</small></span></label></div></fieldset>
+    <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+
+<section class="slide b" id="s5" data-label="Section 4" data-form><div class="inner split">
+  <div class="side"><span class="eyebrow">Section 4 / 5</span><h2>Interests, Talents &amp; Goals</h2><p>Your focus for the next 12 months and what you do outside work or study.</p></div>
+  <div class="fbox">
+    <fieldset class="f" data-k="r"><legend class="req">Main career or personal development focus for the next 12 months</legend><div class="opts">
+      <label class="opt"><input type="radio" name="focus" value="First full-time/professional role">Securing my first full-time / professional role in my field</label>
+      <label class="opt"><input type="radio" name="focus" value="Part-time/casual while studying">Finding stable part-time / casual work while studying</label>
+      <label class="opt"><input type="radio" name="focus" value="Apprenticeship/trade qualification">Starting an apprenticeship or trade qualification</label>
+      <label class="opt"><input type="radio" name="focus" value="Upskilling/transition">Upskilling or transitioning into a new industry</label>
+      <label class="opt"><input type="radio" name="focus" value="Small business/side hustle">Starting or growing a small business / side hustle</label>
+      <label class="opt"><input type="radio" name="focus" value="Further study/scholarships">Pursuing further studies / scholarships</label></div><div class="err">Please choose one.</div></fieldset>
+    <fieldset class="f"><legend>Interests &amp; non-academic talents</legend><span class="h">For youth / KMM community activities. Select all that apply.</span><div class="opts">
+      <label class="opt"><input type="checkbox" name="interests" value="Sports & Fitness">Sports &amp; Fitness (Futsal, Badminton, Martial Arts, Running, Gym, etc.)</label>
+      <label class="opt"><input type="checkbox" name="interests" value="Creative Arts & Media">Creative Arts &amp; Media (Photography, Videography, Design, Nasheed/Music, Calligraphy)</label>
+      <label class="opt"><input type="checkbox" name="interests" value="Public Speaking, MC & Events">Public Speaking, MC &amp; Event Organising</label>
+      <label class="opt"><input type="checkbox" name="interests" value="Volunteering">Volunteering &amp; Community Service</label>
+      <label class="opt"><input type="checkbox" name="interests" value="Business & Investing">Business, Entrepreneurship &amp; Investing</label></div>
+      <input type="text" name="interestsOther" placeholder="Other (optional)" style="margin-top:10px" aria-label="Other interests"></fieldset>
+    <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+
+<section class="slide a" id="s6" data-label="Section 5" data-form><div class="inner split">
+  <div class="side"><span class="eyebrow">Section 5 / 5</span><h2>Training Needs &amp; Community Support</h2><p>Which help is most useful to you.</p></div>
+  <div class="fbox">
+    <fieldset class="f"><legend>Which workshops or training sessions would be most valuable to you right now?</legend><span class="h">Select up to 3.</span><div class="opts">
+      <label class="opt"><input type="checkbox" name="training" value="Resume/CV, LinkedIn & Interview">Australian Resume / CV Writing, LinkedIn &amp; Job Interview Prep</label>
+      <label class="opt"><input type="checkbox" name="training" value="Trades, Apprenticeships & Tickets">Navigating Trades, Apprenticeships &amp; Obtaining Tickets (White Card, RSA, etc.)</label>
+      <label class="opt"><input type="checkbox" name="training" value="Starting a Business">Starting a Business in Australia (ABN, Tax basics, Marketing)</label>
+      <label class="opt"><input type="checkbox" name="training" value="Digital Skills">Digital Skills (Excel for Work, Graphic Design, Video Editing, AI Tools)</label>
+      <label class="opt"><input type="checkbox" name="training" value="Financial Literacy">Financial Literacy (Superannuation, Tax, Budgeting &amp; Investing in Australia)</label>
+      <label class="opt"><input type="checkbox" name="training" value="Public Speaking & Leadership">Public Speaking &amp; Leadership Development</label>
+      <label class="opt"><input type="checkbox" name="training" value="Not looking for training">Not looking for training at the moment</label></div>
+      <div class="err" id="trainErr">You can select up to 3 options.</div>
+      <input type="text" name="trainingOther" placeholder="Other (optional)" style="margin-top:10px" aria-label="Other training"></fieldset>
+    <fieldset class="f"><legend>What kind of support would you appreciate most from the Kemandirian Team?</legend><span class="h">Select all that apply.</span><div class="opts">
+      <label class="opt"><input type="checkbox" name="support" value="Verified job openings/referrals">Sharing verified job openings, referrals, or internship leads</label>
+      <label class="opt"><input type="checkbox" name="support" value="Career mentoring">1-on-1 or group career mentoring with professionals in my industry</label>
+      <label class="opt"><input type="checkbox" name="support" value="Networking">Networking with fellow youth who work in similar fields or run businesses</label>
+      <label class="opt"><input type="checkbox" name="support" value="Business directory">Business promotion / directory within the community</label>
+      <label class="opt"><input type="checkbox" name="support" value="Free workshops">Subsidised or free practical skill workshops</label></div></fieldset>
+    <fieldset class="f"><legend>For those currently working or running a business: would you be open to supporting younger peers?</legend><div class="opts">
+      <label class="opt"><input type="radio" name="mentor" value="Mentor">Yes, I'm happy to be a career / industry mentor</label>
+      <label class="opt"><input type="radio" name="mentor" value="Share openings">Yes, I can share job or internship openings at my workplace</label>
+      <label class="opt"><input type="radio" name="mentor" value="Both">Yes, both!</label>
+      <label class="opt"><input type="radio" name="mentor" value="Not now">Not at the moment, maybe in the future</label></div></fieldset>
+    <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+
+<section class="slide b center" id="s7" data-label="Submit"><div class="inner">
+  <span class="eyebrow">Final step</span>
+  <h2>Review &amp; submit</h2>
+  <p class="lead">Required fields are marked <b style="color:var(--amber)">*</b>. Scroll back to change any answer before sending.</p>
+  <div class="fbox" style="max-width:640px;margin:28px auto 0;text-align:left">
+    <div class="f" data-k="consent" style="margin-bottom:0"><label class="opt"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that the Kemandirian Team and Regional Leadership may store my answers for youth development purposes. <b style="color:var(--amber)">*</b></span></label><div class="err">Please tick the consent box to submit.</div></div>
+    <div class="msg" id="msg" role="alert"></div>
+    <div class="nav" style="justify-content:center"><button type="submit" class="btn" id="send" data-ev="submit">Submit survey</button></div>
+  </div>
+  <div class="help" style="justify-content:center"><span>Need help?</span><a class="btn ghost sm" data-wa="61424452954" data-name="Raju" href="#" target="_blank" rel="noopener">WhatsApp Raju</a><a class="btn ghost sm" data-wa="61412222373" data-name="Fitri" href="#" target="_blank" rel="noopener">WhatsApp Fitri</a></div>
+</div></section>
+</form>
+
+<section class="slide a center" id="sdone" data-label="Done" hidden><div class="inner">
+  <span class="eyebrow">Submitted</span>
+  <h2><mark class="hl">Response received.</mark></h2>
+  <p class="lead">The Kemandirian Team will contact you on WhatsApp when a mentor, job lead or workshop matches your profile. Your data is only visible to the Kemandirian Team and Regional Leadership.</p>
+  <div class="help" style="justify-content:center"><span>Questions?</span><a class="btn ghost sm" data-wa="61424452954" data-name="Raju" href="#" target="_blank" rel="noopener">WhatsApp Raju</a><a class="btn ghost sm" data-wa="61412222373" data-name="Fitri" href="#" target="_blank" rel="noopener">WhatsApp Fitri</a></div>
+</div></section>
+</main>
+
+<script>
+/* ===== CONFIG ===== */
+var PIXEL_ID="ISI_PIXEL_ID_META";   // e.g. 123456789012345
+var ENDPOINT="";                    // Google Apps Script Web App URL
+var WA_MSG="Hi {n}, I have a question about the Youth Skills, Interests & Career Mapping survey.";
+/* ================== */
+(function(){
+"use strict";
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var deck=$("#deck"),f=$("#sf"),msg=$("#msg"),send=$("#send");
+var slides=$$(".slide").filter(function(s){return!s.hidden}),total=slides.length;
+/* Meta Pixel (loaded after page is ready) */
+var px=PIXEL_ID&&PIXEL_ID.indexOf("ISI_")!==0;
+!function(w,d,n,t,s){if(w.fbq)return;n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!w._fbq)w._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=d.createElement("script");t.async=!0;t.src="https://connect.facebook.net/en_US/fbevents.js";s=d.getElementsByTagName("script")[0];w.__fbL=function(){s.parentNode.insertBefore(t,s)}}(window,document);
+function ev(n,d){if(px)fbq("track",n,d||{})}
+if(px){fbq("init",PIXEL_ID);fbq("track","PageView");ev("ViewContent",{content_name:"Youth Skills, Interests & Career Mapping",content_category:"survey"});
+ window.addEventListener("load",function(){var l=function(){window.__fbL&&window.__fbL()};"requestIdleCallback" in window?requestIdleCallback(l,{timeout:2500}):setTimeout(l,1200)})}
+/* WhatsApp buttons */
+$$("[data-wa]").forEach(function(a){a.href="https://wa.me/"+a.dataset.wa+"?text="+encodeURIComponent(WA_MSG.replace("{n}",a.dataset.name));
+ a.addEventListener("click",function(){ev("Lead",{content_name:"WhatsApp "+a.dataset.name,content_category:"contact"})})});
+/* Page navigation */
+var dotnav=$("#dotnav"),prog=$("#progress"),cnt=$("#slidecount");
+slides.forEach(function(s,i){var b=document.createElement("button");b.setAttribute("aria-label","Go to page "+(i+1)+": "+s.dataset.label);b.addEventListener("click",function(){go(i)});dotnav.appendChild(b)});
+var dots=$$("button",dotnav);
+function pad(n){return n<10?"0"+n:""+n}
+function cur(){var mid=deck.scrollTop+deck.clientHeight/2,idx=0;slides.forEach(function(s,i){if(s.offsetTop<=mid)idx=i});return idx}
+function go(i){i=Math.max(0,Math.min(total-1,i));slides[i].scrollIntoView({behavior:"smooth",block:"start"})}
+function chrome(){var i=cur();dots.forEach(function(d,k){d.classList.toggle("active",k===i)});cnt.textContent=pad(i+1)+" / "+pad(total);var p=deck.scrollTop/(deck.scrollHeight-deck.clientHeight)*100;prog.style.width=(isFinite(p)?p:0)+"%"}
+deck.addEventListener("scroll",function(){requestAnimationFrame(chrome)},{passive:true});chrome();
+$("#nextBtn").addEventListener("click",function(){go(cur()+1)});
+$("#prevBtn").addEventListener("click",function(){go(cur()-1)});
+window.addEventListener("keydown",function(e){var t=e.target,tag=t&&t.tagName;if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA"||tag==="BUTTON"||tag==="A")return;
+ if(e.key==="ArrowDown"||e.key==="PageDown"){e.preventDefault();go(cur()+1)}if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();go(cur()-1)}});
+$$("[data-go]").forEach(function(b){b.addEventListener("click",function(){ev("ViewContent",{content_name:"Start survey",content_category:"survey"});go(+b.dataset.go)})});
+/* Reveal + highlight on scroll */
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");$$(".reveal,mark.hl",e.target).forEach(function(x){x.classList.add("in")});io.unobserve(e.target)}})},{root:deck,threshold:.25});slides.forEach(function(s){io.observe(s)});$$(".reveal,mark.hl").forEach(function(x){io.observe(x)})}
+else{$$(".reveal,mark.hl").forEach(function(x){x.classList.add("in")})}
+/* Validation */
+function bad(el,on){el.classList.toggle("bad",on)}
+function validate(s,focus){var ok=true,first=null;
+ $$(".f[data-k]",s).forEach(function(w){var k=w.dataset.k,b=false;
+  if(k==="consent")b=!$("#consent").checked;
+  else if(k==="r")b=!$("input[type=radio]:checked",w);
+  else{var i=$("input[required],select[required]",w);if(i){var v=i.value.trim();b=!v||!i.checkValidity();
+   if(i.name==="phone")b=!/^[+0-9 ()-]{8,16}$/.test(v)||v.replace(/\D/g,"").length<8;
+   if(i.name==="age")b=!(+v>=10&&+v<=60)}}
+  bad(w,b);if(b){ok=false;if(!first)first=w}});
+ if(first&&focus){first.scrollIntoView({behavior:"smooth",block:"center"});var fi=$("input,select",first);fi&&fi.focus({preventScroll:true})}
+ return ok}
+$$("[data-next]").forEach(function(b){b.addEventListener("click",function(){var s=b.closest(".slide");if(validate(s,true))go(slides.indexOf(s)+1)})});
+f.addEventListener("input",function(e){var w=e.target.closest(".f");w&&bad(w,false)});
+f.addEventListener("change",function(e){var w=e.target.closest(".f");w&&bad(w,false);
+ if(e.target.name==="training"){var er=$("#trainErr");if($$("input[name=training]:checked").length>3){e.target.checked=false;er.style.display="block"}else er.style.display="none"}});
+f.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT"&&e.target.type!=="checkbox"){e.preventDefault()}});
+function collect(){var d={timestamp:new Date().toISOString()},fd=new FormData(f);
+ ["fullName","gender","age","phone","email","suburb","group","education","educationOther","field","activity","visa","skills","skillsOther","licences","licencesOther","level","focus","interests","interestsOther","training","trainingOther","support","mentor"].forEach(function(k){d[k]=fd.getAll(k).join("; ")});
+ d.consent="yes";d.page=location.href;return d}
+function showMsg(h){msg.innerHTML=h;msg.style.display="block"}
+f.addEventListener("submit",function(e){e.preventDefault();if(f.website.value)return;msg.style.display="none";
+ var miss=[],firstS=null;$$(".slide[data-form]").forEach(function(s){if(!validate(s,false)){miss.push(s);if(!firstS)firstS=s}});
+ var cons=$("#consent").checked;bad($("[data-k=consent]"),!cons);
+ if(miss.length){showMsg("Some required answers are missing in:<ul>"+miss.map(function(s){return'<li><a href="#" data-jump="'+slides.indexOf(s)+'">'+s.dataset.label+"</a></li>"}).join("")+"</ul>");return}
+ if(!cons)return;
+ if(!ENDPOINT){showMsg("Automatic submission is not enabled yet. Please contact the team via WhatsApp.");return}
+ send.disabled=true;send.textContent="Sending…";
+ fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(collect())})
+ .then(function(){ev("Lead",{content_name:"Youth Skills, Interests & Career Mapping",content_category:"survey",status:"submitted"});
+  var d=$("#sdone");d.hidden=false;document.body.classList.add("submitted");slides=[d];total=1;dots.forEach(function(x){x.style.display="none"});deck.scrollTo({top:0});chrome();$("#arrows").style.display="none"})
+ .catch(function(){send.disabled=false;send.textContent="Submit survey";showMsg("Your response was not sent. Check your connection and try again.")})});
+msg.addEventListener("click",function(e){var a=e.target.closest("[data-jump]");if(a){e.preventDefault();go(+a.dataset.jump)}});
+})();
+</script>
+</body>
+</html>
