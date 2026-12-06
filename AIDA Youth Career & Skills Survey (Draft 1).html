@@ -129,9 +129,6 @@ input::placeholder{color:#8f83c4}
     <div class="f" data-k="t"><label class="req" for="fullName">Full Name</label><input type="text" id="fullName" name="fullName" autocomplete="name" required><div class="err">Please enter your full name.</div></div>
     <fieldset class="f" data-k="r"><legend class="req">Gender</legend><div class="opts cols"><label class="opt"><input type="radio" name="gender" value="Male">Male</label><label class="opt"><input type="radio" name="gender" value="Female">Female</label></div><div class="err">Please choose one.</div></fieldset>
     <div class="f" data-k="age"><label class="req" for="age">Current Age</label><input type="number" id="age" name="age" min="10" max="60" inputmode="numeric" required><div class="err">Please enter a valid age.</div></div>
-    <div class="f" data-k="phone"><label class="req" for="phone">Active Mobile Number (WhatsApp)</label><span class="h">For job alerts and workshop updates.</span><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx" required><div class="err">Please enter a valid mobile number.</div></div>
-    <div class="f" data-k="email"><label class="req" for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email" required><div class="err">Please enter a valid email address.</div></div>
-    <div class="f" data-k="t"><label class="req" for="suburb">Suburb &amp; State / Territory</label><span class="h">e.g. Clayton VIC, Perth WA, or your city in New Zealand.</span><input type="text" id="suburb" name="suburb" autocomplete="address-level2" required><div class="err">Please enter your suburb and state.</div></div>
     <div class="f" data-k="sel"><label class="req" for="group">Local Group (Kelompok)</label><select id="group" name="group" required><option value="">Select your group</option><option>Sydney 1</option><option>Sydney 2</option><option>Wellington</option><option>Brisbane</option><option>Cairns</option><option>Hobart</option><option>Auckland</option><option>Melbourne</option><option>Adelaide</option><option>Perth</option><option>Darwin</option><option>Other / Not sure</option></select><div class="err">Please select your group.</div></div>
     <div class="nav"><span></span><button type="button" class="btn" data-next>Next</button></div>
   </div>
@@ -149,7 +146,7 @@ input::placeholder{color:#8f83c4}
       <label class="opt"><input type="radio" name="education" value="Overseas Qualification">Overseas Qualification (from Indonesia or other countries)</label>
       <label class="opt"><input type="radio" name="education" value="Other">Other</label></div>
       <input type="text" name="educationOther" placeholder="If other, please specify" style="margin-top:8px" aria-label="Other education"><div class="err">Please choose one.</div></fieldset>
-    <div class="f"><label for="field">Field of Study / Trade / Major</label><span class="h">e.g. Accounting, Nursing, IT, Carpentry, Civil Engineering, Business.</span><input type="text" id="field" name="field"></div>
+    <div class="f"><label for="field">Field of Study / Trade / Major</label><span class="h">e.g. Accounting, Nursing, IT, Carpentry, Civil Engineering, Business (if you're not sure or still in school, put the field that you're most intrested in).</span><input type="text" id="field" name="field"></div>
     <fieldset class="f" data-k="r"><legend class="req">Current primary activity / employment status</legend><div class="opts">
       <label class="opt"><input type="radio" name="activity" value="Studying Full-Time">Studying Full-Time (University / TAFE / College)</label>
       <label class="opt"><input type="radio" name="activity" value="Working Full-Time">Working Full-Time</label>
@@ -276,7 +273,7 @@ input::placeholder{color:#8f83c4}
 <script>
 /* ===== CONFIG ===== */
 var PIXEL_ID="ISI_PIXEL_ID_META";   // e.g. 123456789012345
-var ENDPOINT="";                    // Google Apps Script Web App URL
+var ENDPOINT="https://script.google.com/macros/s/AKfycbzJNnaNZxjoZHkVhlzk6iJaZWo2LLzNMYZ6hTF44dNLVwbTVGsDi-K30WpZTgr6z3Fx6w/exec";                    // Google Apps Script Web App URL
 var WA_MSG="Hi {n}, I have a question about the Youth Skills, Interests & Career Mapping survey.";
 /* ================== */
 (function(){
